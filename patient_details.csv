@@ -1,0 +1,11 @@
+patient_id,name,age,gender,city,height_cm
+1,Aarav,25,M,delhi,170cm
+2,,-30,F,Mumbai,165
+3,Riya,45,Male,DELHI,172cm
+4,Kabir,-50,F,mumbai,160cm
+5,,35,M,Chennai,abc
+6,Ananya,28,Female,CHENNAI,158cm
+7,Rohan,-40,M,delhi,180cm
+8,Simran,32,F,Mumbai,NaN
+9,Aditya,29,Male,DELHI,175cm
+10,,-60,F,chennai,169cm

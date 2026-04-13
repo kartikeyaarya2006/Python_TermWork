@@ -1,0 +1,11 @@
+patient_id,diagnosis,admission_date,bp,sugar_level,visit_cost
+1,Cancer,12-01-2024,high,80,5000
+2,Cold,15-02-2024,low,95,2000
+3,Scurvy,03.03.2024,high,123,3400
+4,Asthma,"April 5, 2024",130/85,99,4999
+5,Diabetes,10-06-2024,low,110,6565
+6,Flu,15-07-2024,120/85,,8999
+7,Covid,2024.08.20,high,175,4000
+8,Infection,Sept 1 2024,135/86,,2220
+9,Hypertension,05-10-2024,high,79,6500
+10,Eye Flu,11-11-2024,135/88,98,7000
